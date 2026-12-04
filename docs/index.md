@@ -87,5 +87,5 @@ Run these in order. On any non-zero exit, stop and report the failing command an
 - **[Open source](open-source.md)** — what is open, under which license, where the code is, and what the Art Computer does without Feral File.
 - **[dp1-cli](https://github.com/display-protocol/dp1-cli/blob/main/docs/quickstart.md)** — validate, sign, and publish DP-1 protocol payloads.
 - **[Artwork Library](https://github.com/feral-file/ffa-js)** — JS library artists embed in software artworks for provenance, deterministic randomness, and on-chain data. Docs live with the library.
-- **[Exhibitions OpenAPI](https://feralfile.com/.well-known/openapi.json)** — read-only endpoints for discovering exhibitions, series, and artworks. Complementary to `ff-cli`, not an alternative.
-- **No MCP server.** Use `ff-cli` (CLI) or the Exhibitions OpenAPI (HTTP).
+- **Exhibitions as DP-1** — every exhibition, series, and artwork page on feralfile.com publishes its DP-1 twin, a `playlist.json` or `channel.json`; the same documents are on the [Hosted Feed](hosted-feed/index.md) at `https://feed.feralfile.com`. Read them to discover exhibitions, series, and artworks. Complementary to `ff-cli`, not an alternative.
+- **No MCP server.** Use `ff-cli` (CLI) or the DP-1 documents (HTTP).
