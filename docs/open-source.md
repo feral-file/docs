@@ -7,7 +7,7 @@ Everything that displays the work is open source: the protocol, the operating sy
 | Component | What it is | Code | License |
 | :-- | :-- | :-- | :-- |
 | DP-1 | The playlist protocol: anyone can publish a playlist, any player that speaks DP-1 can display it | [display-protocol/dp1](https://github.com/display-protocol/dp1) | CC BY 4.0 |
-| FF OS | The Art Computer's operating system: the image build and the system services | [feral-file/ffos](https://github.com/feral-file/ffos), [feral-file/ffos-user](https://github.com/feral-file/ffos-user) | Apache 2.0 |
+| FF OS | The Art Computer's operating system: the image build and the system services | [feral-file/ffos](https://github.com/feral-file/ffos) | Apache 2.0 |
 | FF Player | The player FF OS runs; it displays each work | [feral-file/ff-player](https://github.com/feral-file/ff-player) | MPL 2.0 |
 | ff-cli | Build a playlist, display it on an Art Computer on your network, publish it to a feed | [feral-file/ff-cli](https://github.com/feral-file/ff-cli) | MIT |
 | DP-1 feed server | The server that holds playlists and channels for players to fetch; Feral File's hosted feed runs it | [display-protocol/dp1-feed-v2](https://github.com/display-protocol/dp1-feed-v2) | MPL 2.0 |
