@@ -2,6 +2,121 @@
 
 Weekly notes on changes available in Feral File. Each entry lists the versions it covers.
 
+## Dec 22 2026
+
+### Feral File Mobile App 1.9.47 — Publish your Profile, and playlists of one series open into their works
+
+**Your Profile can now be published to the feed, whenever you choose.** A playlist made of one series shows its works one by one.
+
+- **Profile.** Your profile stays on your phone until you choose **Publish to the feed**; after that, your later edits are published too.
+- **Playlists.** A complete playlist of one series shows each work in the playlist's own order, and long lists scroll more smoothly.
+- **People.** Credits that declare the same key are one person, with one page.
+- **Art Computer.** A phone with access that is not the owner can use Interact (keyboard and gestures) on FF OS 3.2.5 or later. Browser Pairing now says it shows a code, not a QR code.
+
+Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Android.
+
+---
+
+## Dec 17 2026
+
+### Feral File Mobile App 1.9.46 — Exhibition playlists open again, and works on Base keep their identity
+
+**Feral File exhibition and series playlists can be added by link and followed again.** If an earlier import shows "Import issue", tap to retry.
+
+- **One person, one page.** A curator credited with an account now opens the same page as their artist credit.
+- **Other networks.** Works on Base and other networks are no longer confused with Ethereum works that share a contract address and token ID.
+- **Previews.** Raster previews arrive as WebP, and small pixel art keeps its exact colors.
+
+Covers mobile app 1.9.45–1.9.46. These changes are available in 1.9.46 on iOS and Android.
+
+---
+
+## Dec 14 2026
+
+### Feral File Mobile App 1.9.44 — A Profile of your own, and one page per person
+
+**Profile replaces Sharing key in Settings, and an artist, curator, or publisher now has one page however you reach it.** Launching and scrolling are faster.
+
+- **Profile.** Set your name, picture, biography, links and location, with your sharing keys inside. Saving updates every playlist you have shared, and those playlists have their own section. Unsaved changes are no longer lost silently.
+- **People and search.** Search shows one People group for artists and curators, and the Add row stays tappable while the app is busy.
+- **Hidden works.** Settings lists every work you have hidden, grouped by playlist, so you can restore them in one place.
+- **Art Computer.** Owners can turn scheduled automatic OS updates off where the Art Computer offers it. Manual updates stay available.
+- **Speed and fixes.** Faster launch, smoother scrolling and less background work. Thumbnails stay on your phone longer. Images in formats such as AVIF no longer freeze the screen on Android, and adding a marketplace link keeps the app responsive.
+
+Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS and Android.
+
+---
+
+## Dec 9 2026
+
+### Feral File Mobile App 1.9.40 — Signed playlists, kept as DP-1 documents
+
+**The app now keeps your library as DP-1 documents and signs the playlists you make.** The first launch after updating converts your library once; your playlists, Favorites and wallets are kept.
+
+- **Signed playlists.** Editing one signed by another of your keys asks you to switch. One you do not hold the key for is edited as your own copy.
+- **Checks on what you add.** A playlist or channel added by link that is unsigned, altered, or invalid is refused.
+- **About tab.** A playlist shows its open date and links.
+
+Covers mobile app 1.9.39–1.9.40. These changes are available in 1.9.40 on iOS and 1.9.39 on Android.
+
+---
+
+## Dec 4 2026
+
+### Feral File Mobile App 1.9.38 — A quicker touchpad and clearer playlist errors
+
+**The touchpad keeps up with your finger over the internet, and a playlist the Art Computer cannot display says so instead of "Couldn't reach".**
+
+- On iOS, large playlists reach the Art Computer faster. Android gets this with 1.9.39.
+- On an up-to-date Art Computer, long playlists it is displaying load in the app in pages.
+
+Covers mobile app 1.9.38. These changes are available in 1.9.38 on iOS and Android.
+
+---
+
+## Dec 2 2026
+
+### Feral File Mobile App 1.9.37 — Keeps your library through slow updates
+
+**A slow database upgrade no longer deletes your library.** If Daily or channels went empty after an earlier update, they sync again.
+
+- A phone without access, away from the Art Computer's Wi-Fi, is told how to get it instead of "Couldn't reach" or "offline".
+- Owners can clear the Art Computer's display cache from Device settings.
+- Large playlists are faster to display.
+
+Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Android.
+
+---
+
+## Dec 1 2026
+
+### Feral File Mobile App 1.9.36 — Wallets from Raster, and setup from the code on screen
+
+**An Art Computer is set up from the code on its screen, on its Wi-Fi or away from it, and wallets now sync from Raster.**
+
+- **Setup.** Scan the code to set up an Art Computer and become its owner. Setting up away from its Wi-Fi needs FF OS 3.1.0 or later.
+- **Wallets.** A wallet shows its sync progress and offers a retry when a sync fails. Wallet works load again after this update; Favorites and your playlists are kept. Rebuild metadata is gone.
+- **Accessibility.** Large system text no longer cuts off the interface.
+
+Covers mobile app 1.9.36. These changes are available in 1.9.36 on iOS and Android.
+
+---
+
+## Nov 24 2026
+
+### Feral File Mobile App 1.9.35 — Simpler access, and Save beside Share
+
+**Art Computer access has less in the way: Remove is there in every access state, and one notice replaces the pop-ups and banners.**
+
+- **Setup.** A setup code scanned with the iPhone camera opens setup directly, the network prompt opens the scanner, and a controller link that starts the app goes to the approval.
+- **Playlists and works.** Save playlist sits beside Share, and a saved copy keeps the curator's order. Works stored on onchfs show a still on your phone. A series names its proofs beside its edition count, such as 1/1 + AE.
+- **History and status.** History shows the list while the Art Computer settles which work is on screen, and the Checking and error strips open the Art Computer's settings.
+- **Fixes.** An artwork can no longer put its own system pop-up over the app.
+
+Covers mobile app 1.9.29–1.9.35. These changes are available in 1.9.35 on iOS and Android.
+
+---
+
 ## Nov 16 2026
 
 ### Feral File Mobile App 1.9.28 — A redesigned Home and Control Center, and an Art Computer you reach over your own network
