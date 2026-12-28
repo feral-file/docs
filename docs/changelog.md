@@ -17,6 +17,18 @@ Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Andro
 
 ---
 
+### FF OS 3.2.6 — FF1 can now display art directly from IPFS peers
+
+**Your FF1 can now fetch a work from IPFS peers using just its address.** If no data arrives for 20 seconds, it tries a gateway. Cast playlists saved on FF OS 3.2.5 again to use IPFS peers.
+
+- **Files from web works.** When a web work offers files to download, scan its QR code with a phone on the same local network to save them.
+- **IPFS playlists.** Your FF1 prioritizes the work you select and displays it once the full download arrives, even if another work is on screen in the meantime.
+- **Wi-Fi setup on iPhone.** After your iPhone joins the setup hotspot, a second QR code appears again so you can scan it to open the Wi-Fi form.
+
+Covers FF OS 3.2.6.
+
+---
+
 ## Dec 21 2026
 
 ### ff-cli 4.7.3 — Keeps find, build, and enrich working
@@ -80,6 +92,18 @@ Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS 
 
 ---
 
+### FF OS 3.2.5 — Art Computer now saves web artworks for offline display
+
+**Your Art Computer now tries to save HTML and JavaScript works automatically as it displays them online.** Works with a complete copy can display offline the next time your Art Computer starts.
+
+- **Keep.** If a web work needs downloading, Keep shows progress on screen and resumes your display when the download finishes.
+- **Offline Wi-Fi.** When a saved work is ready to display, the Wi-Fi setup QR code now clears after one minute and stays hidden during connection retries.
+- **Feral File Daily.** Long playlists now show the scheduled day even when it falls late in the list.
+
+Covers FF OS 3.2.5.
+
+---
+
 ## Dec 10 2026
 
 ### ff-cli 4.6.0 — Run your Art Computer from the terminal
@@ -131,6 +155,19 @@ Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 
 ---
 
+## Dec 7 2026
+
+### FF OS 3.2.2 — Art Computer can now display works directly from smart contracts
+
+**Art Computer now supports `web3://` links to works that a smart contract returns directly.**
+
+- **WebGL display.** Fixed a blank screen on FF1 when a work used the largest texture size the device reported.
+- **Wi-Fi setup.** If Art Computer can’t join your Wi-Fi network, the setup page now shows the error automatically when your phone reconnects to the Art Computer hotspot.
+
+Covers FF OS 3.2.2.
+
+---
+
 ## Dec 4 2026
 
 ### Feral File Mobile App 1.9.38 — A quicker touchpad and clearer playlist errors
@@ -141,6 +178,18 @@ Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 - On an up-to-date Art Computer, long playlists it is displaying load in the app in pages.
 
 Covers mobile app 1.9.38. These changes are available in 1.9.38 on iOS and Android.
+
+---
+
+### FF OS 3.2.1 — Art Computer can display playlists of up to 10,000 items
+
+**Art Computer now supports playlists of up to 10,000 items and 16 MiB of playlist data.** How much you can send in a single cast still depends on the app and connection.
+
+- **Default playlist.** After pairing, Art Computer displays the default playlist again when there’s no saved playlist to resume at startup.
+- **Repeat one.** A video that can rewind now repeats without the pause and crossfade that came with reloading it.
+- **Web works.** Works that use sound now play audio again.
+
+Covers FF OS 3.2.1.
 
 ---
 
@@ -158,6 +207,18 @@ Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Andro
 
 ---
 
+### FF OS 3.2.0 — Art Computer can now display website artworks that block embedding
+
+**Your Art Computer now opens website artworks at their own addresses.** This lets it display works that block other pages from embedding them.
+
+- **Offline display.** Website artworks saved with the older player now open live when you’re online, but you’ll need to download them again for offline display.
+- **Playback errors.** If the next work is unreachable, a notice appears over the current work and you can still interact with it.
+- **Scheduled playlists.** When a playlist updates, the current work stays on display until the next work is due or if your content settings block it.
+
+Covers FF OS 3.2.0.
+
+---
+
 ## Dec 1 2026
 
 ### Feral File Mobile App 1.9.36 — Wallets from Raster, and setup from the code on screen
@@ -169,6 +230,20 @@ Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Andro
 - **Accessibility.** Large system text no longer cuts off the interface.
 
 Covers mobile app 1.9.36. These changes are available in 1.9.36 on iOS and Android.
+
+---
+
+## Nov 27 2026
+
+### FF OS 3.1.0 — Title cards replace labels over the art
+
+**A full-screen black title card now shows the exhibition name, artist and work title for 10 seconds when a playlist starts and once an hour after that.** Owners can turn labels off to hide the card.
+
+- **Repeat one.** Your Art Computer now remembers this setting across restarts, so each work you choose stays on display until you change it.
+- **Offline display.** When your Art Computer restarts without a network connection, it can display the last work if you saved it for offline use, and the Wi-Fi code clears after a minute.
+- **Wallet collections.** Your Art Computer now starts on the work you chose even if it’s past the first 50 works, up to the 255-work limit.
+
+Covers FF OS 3.1.0.
 
 ---
 
@@ -202,6 +277,20 @@ Covers ff-cli 4.3.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 When Raster refuses requests or cannot be reached, `ff-cli find` says so and builds from what you gave it: a token link gives a one-item playlist, and a wallet address lists its holdings. A `raster.art/artwork/…` link still needs Raster.
 
 Covers ff-cli 4.2.2. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.2.2).
+
+---
+
+## Nov 17 2026
+
+### FF OS 3.0.1 — Art Computer can display onchfs works again
+
+**Art Computer now reads onchfs works directly from Ethereum, Base and Tezos.** This restores works that stopped loading when the fxhash gateway shut down.
+
+- **Unavailable works.** Art Computer now skips works it has identified as broken when other works in the playlist can play, except when repeating one work.
+- **Series.** Art Computer displays identical editions just once and can now pick one edition at random from a series of distinct works.
+- **Playlist updates.** When a playlist grows, newly added works now enter rotation and selecting one displays the right work.
+
+Covers FF OS 3.0.1.
 
 ---
 
