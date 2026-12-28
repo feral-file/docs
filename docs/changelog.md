@@ -17,6 +17,16 @@ Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Andro
 
 ---
 
+## Dec 21 2026
+
+### ff-cli 4.7.3 — Keeps find, build, and enrich working
+
+`find`, `build`, and `enrich` now read the source resolver's DP-1 answers. Update to keep these commands working as the resolver retires its older answer format.
+
+Covers ff-cli 4.7.3. Install or upgrade with `npm i -g @feralfile/cli`. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.7.3).
+
+---
+
 ## Dec 17 2026
 
 ### Feral File Mobile App 1.9.46 — Exhibition playlists open again, and works on Base keep their identity
@@ -28,6 +38,29 @@ Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Andro
 - **Previews.** Raster previews arrive as WebP, and small pixel art keeps its exact colors.
 
 Covers mobile app 1.9.45–1.9.46. These changes are available in 1.9.46 on iOS and Android.
+
+---
+
+### ff-cli 4.7.2 — Find keeps works that have no token
+
+`ff-cli find` on a collection or show page keeps every work the page's playlist lists, in order, including off-chain and plain-URL works. A Feral File series page shows the works in its own playlist.
+
+Covers ff-cli 4.7.2. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.7.2).
+
+---
+
+## Dec 15 2026
+
+### ff-cli 4.7.1 — Raster is the token source, on more networks
+
+**Raster, read through the source resolver, is now the only token source.** Token lookups and wallet walks also cover Base, Arbitrum, OP Mainnet, Zora, and Shape.
+
+- Remove `tokenSource: "indexer"` from your config or `FF_TOKEN_SOURCE`; it now fails with that instruction.
+- `build_playlist` for a whole contract without `tokenIds` no longer works.
+- `ff-cli device auto-update` reads or sets automatic OS updates.
+- `device panel --mute` is removed.
+
+Covers ff-cli 4.7.1. This includes the changes tagged as 4.7.0, which was not published to npm. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.7.1).
 
 ---
 
@@ -47,6 +80,19 @@ Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS 
 
 ---
 
+## Dec 10 2026
+
+### ff-cli 4.6.0 — Run your Art Computer from the terminal
+
+**`ff-cli device` now covers the everyday controls and the owner's settings.**
+
+- Status, rotate, volume, monitor controls, display settings, duration, sleep, wake, schedule, rename, and reboot.
+- For owners: shutdown, update, factory reset, Wi-Fi setup, content policy, series playback, analytics, and beta. Destructive commands ask you to confirm.
+
+Covers ff-cli 4.6.0. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.6.0).
+
+---
+
 ## Dec 9 2026
 
 ### Feral File Mobile App 1.9.40 — Signed playlists, kept as DP-1 documents
@@ -58,6 +104,30 @@ Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS 
 - **About tab.** A playlist shows its open date and links.
 
 Covers mobile app 1.9.39–1.9.40. These changes are available in 1.9.40 on iOS and 1.9.39 on Android.
+
+---
+
+### ff-cli 4.5.0 — Works state which network they are on
+
+**Playlists ff-cli builds record each contract's network**, so the same address and token ID on two networks are never confused.
+
+- `--assume-ethereum` is removed. Use `ff-cli enrich playlist.json --chain-id eip155:1`, then sign the playlist again.
+
+Covers ff-cli 4.5.0. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.5.0).
+
+---
+
+### ff-cli 4.4.0 — Keep a playlist on your Art Computer, and send large ones faster
+
+**`ff-cli download` asks an Art Computer to keep a playlist's works so it displays them with no network.** `download --displayed` keeps the work it is showing now.
+
+- Large playlists reach the Art Computer faster and compressed, and one over its limits is refused before sending.
+- `find` lists every work on long collection, show, and series pages.
+- Commands that reach an Art Computer stop when your ff-cli is below the required version, and name the update command.
+- Sending through the relay needs up-to-date FF OS.
+- A relay connection problem says the Art Computer is not reachable instead of looking like a key error.
+
+Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.4.0).
 
 ---
 
@@ -117,6 +187,24 @@ Covers mobile app 1.9.29–1.9.35. These changes are available in 1.9.35 on iOS 
 
 ---
 
+## Nov 18 2026
+
+### ff-cli 4.3.0 — Find goes through one source resolver
+
+`ff-cli find` looks up raster.art, Art Blocks, objkt, fxhash, OpenSea, Feral File, and Verse links, series, and wallets through the Feral File source resolver. It no longer calls Raster or the marketplaces itself.
+
+Covers ff-cli 4.3.0. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.3.0).
+
+---
+
+### ff-cli 4.2.2 — Find works without Raster
+
+When Raster refuses requests or cannot be reached, `ff-cli find` says so and builds from what you gave it: a token link gives a one-item playlist, and a wallet address lists its holdings. A `raster.art/artwork/…` link still needs Raster.
+
+Covers ff-cli 4.2.2. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.2.2).
+
+---
+
 ## Nov 16 2026
 
 ### Feral File Mobile App 1.9.28 — A redesigned Home and Control Center, and an Art Computer you reach over your own network
@@ -133,6 +221,63 @@ Covers mobile app 1.9.29–1.9.35. These changes are available in 1.9.35 on iOS 
 - **Playback and speed.** Display on a work enters its playlist at that work, and the display request names that work as where to start. The Now Displaying bar's thumbnail and title are one card that slides together. Mine and Search strips are paged, each playlist row's strip is read through one capped query, a tab keeps its rows while it is hidden, catalog sync reports progress only for the channels that changed, and a web preview is unloaded when you leave it.
 
 Covers mobile app 1.8.41–1.9.28. These changes are available in 1.9.28 on iOS and Android.
+
+---
+
+### ff-cli 4.2.1 — Pair ff-cli from the owner's phone
+
+**`ff-cli device pair` prints a link the owner opens on their phone** to add this computer in the Feral File app, as Owner or Can display.
+
+- On a terminal the QR code carries the same link. The default wait is 10 minutes.
+- A refused command points you back to `device pair`.
+
+Covers ff-cli 4.2.1. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.2.1).
+
+---
+
+## Nov 14 2026
+
+### ff-cli 4.2.0 — Display an exhibition by its page address
+
+**`ff-cli display <page address>` displays the playlist a web page declares**, such as a Feral File exhibition page.
+
+```
+ff-cli display https://feralfile.com/exhibitions/e-volved-formulae-8an
+```
+
+- `find` lists a collector wallet's holdings when the address is not an artist.
+- `build` no longer waits a minute per requirement on older works.
+- Refusing an unsigned playlist now shows the `ff-cli sign` command.
+
+Covers ff-cli 4.2.0. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.2.0).
+
+---
+
+## Nov 5 2026
+
+### ff-cli 4.1.0 — Guest control
+
+**On FF OS 3.0.0, anyone on an owned Art Computer's network can display and control it while the owner leaves Guest control on.** `ff-cli device lan --open` or `--close` switches it; only an owner can.
+
+- An Art Computer with no owner is set up as owner in the Feral File app before `device pair` or `ssh`.
+- Refusals say whether the command needs the owner or the same network.
+
+Covers ff-cli 4.1.0. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.1.0).
+
+---
+
+## Nov 4 2026
+
+### ff-cli 4.0.0 — Display, report, and secure control
+
+**`ff-cli display` puts a playlist, media, or web page on your Art Computer**, and ff-cli works with the access controls in FF OS 3.0.0.
+
+- `find --display` and `--no-display` choose whether to display the result. Scripts that read the printed words "Playing" or "Play failed" need the new ones.
+- `device pair` pairs ff-cli as a controller. `device controllers`, `revoke`, and `unpair` list and remove access.
+- `ff-cli report` sends a problem report to Feral File support; if it cannot be delivered, it names support@feralfile.com.
+- The default feed is `feed.feralfile.com`, so `publish` and `unpublish` work without configuring one.
+
+Covers ff-cli 4.0.0. Requires Node.js 22 or later. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.0.0).
 
 ---
 
