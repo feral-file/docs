@@ -17,6 +17,18 @@ Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Andro
 
 ---
 
+### FF OS 3.2.6 — Download files from an artwork to your phone
+
+You can now **download files from web works** by scanning the QR code they display. Anyone on the Art Computer’s local network with the active link can download that work’s files.
+
+- **Wi-Fi setup.** On iPhone, scan the first QR code to join the hotspot. The second code appears again. Scan it to open Wi-Fi setup.
+- **Displaying art.** Send your current channel again after updating so the Art Computer can load IPFS works directly from peers. To restart a video frozen on its last frame, turn on Repeat or send it again. If a work runs out of memory, the Art Computer skips it and stays on.
+- **Future updates.** If the new version can’t boot, the Art Computer automatically returns to the previous version.
+
+Covers FF OS 3.2.6.
+
+---
+
 ## Dec 21 2026
 
 ### ff-cli 4.7.3 — Keeps find, build, and enrich working
@@ -80,6 +92,18 @@ Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS 
 
 ---
 
+### FF OS 3.2.5 — Art Computer now saves web artworks for offline display
+
+**Your Art Computer now tries to save HTML and JavaScript works as it displays them online.** Complete copies can display offline the next time it starts. We fixed two issues that could leave copies incomplete, even for works you’d displayed before.
+
+- **Keep.** Temporary copies stay out of Downloads and may be removed when space runs low. Keep saves complete copies without interrupting the display. For incomplete copies, it shows download progress, then resumes your display.
+- **Offline Wi-Fi.** When a saved work is ready and no phone is connected, the automatic Wi-Fi QR code clears one minute after it first appears and stays hidden during retries. It stays visible during manual setup or while a phone is connected.
+- **Feral File Daily.** Long channels now display the scheduled day even when it falls late in the list.
+
+Covers FF OS 3.2.5.
+
+---
+
 ## Dec 10 2026
 
 ### ff-cli 4.6.0 — Run your Art Computer from the terminal
@@ -131,6 +155,19 @@ Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 
 ---
 
+## Dec 7 2026
+
+### FF OS 3.2.2 — Art Computer can now display works directly from smart contracts
+
+When you send a work whose **`web3://` address** points to a smart contract that returns the work directly, your Art Computer can now display it.
+
+- **WebGL display.** FF1 now displays works that previously left the screen blank when they used the largest texture size FF1 reported.
+- **Wi-Fi setup.** If your Art Computer can’t join your Wi-Fi network, the setup page now shows the error automatically when your phone reconnects to the Art Computer hotspot. You can see what went wrong without reloading the page or entering your password again.
+
+Covers FF OS 3.2.2.
+
+---
+
 ## Dec 4 2026
 
 ### Feral File Mobile App 1.9.38 — A quicker touchpad and clearer playlist errors
@@ -141,6 +178,18 @@ Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 - On an up-to-date Art Computer, long playlists it is displaying load in the app in pages.
 
 Covers mobile app 1.9.38. These changes are available in 1.9.38 on iOS and Android.
+
+---
+
+### FF OS 3.2.1 — Art Computer can display channels of up to 10,000 works
+
+You can now send a **channel of up to 10,000 works** to your Art Computer. The channel itself can be up to 16 MiB. How much you can send at once depends on your app and connection.
+
+- **Setup.** First pairing no longer waits for the default channel to load. At startup, a paired Art Computer displays the default channel again when there’s no saved channel to resume.
+- **Repeat one.** Videos that can rewind repeat without a pause or crossfade. Web works have sound again.
+- **Updates.** If an update from 3.1.x kept failing, installing this update skips incompatible saved channels, schedules and display settings. Shuffled channels resume on the correct work.
+
+Covers FF OS 3.2.1.
 
 ---
 
@@ -158,6 +207,18 @@ Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Andro
 
 ---
 
+### FF OS 3.2.0 — Art Computer now displays website artworks that block embedding
+
+**You can now send website artworks that block embedding to your Art Computer.** It opens each work at its own address.
+
+- **Offline display.** If you have an older website download, your Art Computer opens the site live when online. Download it again for offline display.
+- **Channel updates.** The current work stays visible until the next work is due. It also stays visible if your content settings block the next work. Videos no longer freeze when a channel refreshes during a transition. If the next work is unreachable, a notice appears and you can still interact with the current work.
+- **Setup and updates.** First pairing can finish before the default work appears. If your Art Computer can’t import its data, it can still finish updating.
+
+Covers FF OS 3.2.0.
+
+---
+
 ## Dec 1 2026
 
 ### Feral File Mobile App 1.9.36 — Wallets from Raster, and setup from the code on screen
@@ -169,6 +230,20 @@ Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Andro
 - **Accessibility.** Large system text no longer cuts off the interface.
 
 Covers mobile app 1.9.36. These changes are available in 1.9.36 on iOS and Android.
+
+---
+
+## Nov 27 2026
+
+### FF OS 3.1.0 — Title cards replace labels over the art
+
+With labels on, you can now **see the artist and work title on a black title card**, along with the exhibition name when available. It fills the screen for 10 seconds when a channel starts and once an hour after that.
+
+- **Repeat one.** Set Repeat one in Control Center to keep each work you send on display until you change it. Your Art Computer remembers the setting across restarts.
+- **Wallet channels.** When you send a wallet channel, your Art Computer can now start at the work you chose among the first 255 works it finds, including on-chain fxhash works and works in positions 51–255.
+- **Offline display.** After a restart without internet, your Art Computer can display the last work it saved. The Wi-Fi join code clears after a minute if there’s a saved work.
+
+Covers FF OS 3.1.0.
 
 ---
 
@@ -202,6 +277,20 @@ Covers ff-cli 4.3.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 When Raster refuses requests or cannot be reached, `ff-cli find` says so and builds from what you gave it: a token link gives a one-item playlist, and a wallet address lists its holdings. A `raster.art/artwork/…` link still needs Raster.
 
 Covers ff-cli 4.2.2. [Release notes](https://github.com/feral-file/ff-cli/releases/tag/4.2.2).
+
+---
+
+## Nov 17 2026
+
+### FF OS 3.0.1 — Art Computer displays onchfs works again
+
+**Send onchfs works again.** Art Computer now reads them directly from Ethereum, Base and Tezos after the fxhash gateway closed.
+
+- **Starting a channel.** Owners and controllers can send a channel starting at a chosen available work. Display-only sites can’t. When a channel grows, new works enter rotation and selecting one displays the right work.
+- **Series.** Art Computer displays identical editions just once. In Random mode, it picks one of the distinct editions at random each time you send the channel.
+- **Unavailable works.** Art Computer skips known broken works when others are available, except when repeating one work. If an IPFS gateway times out, Art Computer reports a playback failure instead of showing a broken image icon.
+
+Covers FF OS 3.0.1.
 
 ---
 
