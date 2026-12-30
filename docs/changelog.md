@@ -17,13 +17,13 @@ Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Andro
 
 ---
 
-### FF OS 3.2.6 — FF1 can now display art directly from IPFS peers
+### FF OS 3.2.6 — Download files from an artwork to your phone
 
-**Your FF1 can now fetch a work from IPFS peers using just its address.** If no data arrives for 20 seconds, it tries a gateway. Cast playlists saved on FF OS 3.2.5 again to use IPFS peers.
+You can now **download files from web works** by scanning the QR code they display. Anyone on the Art Computer’s local network with the active link can download that work’s files.
 
-- **Files from web works.** When a web work offers files to download, scan its QR code with a phone on the same local network to save them.
-- **IPFS playlists.** Your FF1 prioritizes the work you select and displays it once the full download arrives, even if another work is on screen in the meantime.
-- **Wi-Fi setup on iPhone.** After your iPhone joins the setup hotspot, a second QR code appears again so you can scan it to open the Wi-Fi form.
+- **Wi-Fi setup.** On iPhone, scan the first QR code to join the hotspot. The second code appears again. Scan it to open Wi-Fi setup.
+- **Displaying art.** Send your current channel again after updating so the Art Computer can load IPFS works directly from peers. To restart a video frozen on its last frame, turn on Repeat or send it again. If a work runs out of memory, the Art Computer skips it and stays on.
+- **Future updates.** If the new version can’t boot, the Art Computer automatically returns to the previous version.
 
 Covers FF OS 3.2.6.
 
@@ -94,11 +94,11 @@ Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS 
 
 ### FF OS 3.2.5 — Art Computer now saves web artworks for offline display
 
-**Your Art Computer now tries to save HTML and JavaScript works automatically as it displays them online.** Works with a complete copy can display offline the next time your Art Computer starts.
+**Your Art Computer now tries to save HTML and JavaScript works as it displays them online.** Complete copies can display offline the next time it starts. We fixed two issues that could leave copies incomplete, even for works you’d displayed before.
 
-- **Keep.** If a web work needs downloading, Keep shows progress on screen and resumes your display when the download finishes.
-- **Offline Wi-Fi.** When a saved work is ready to display, the Wi-Fi setup QR code now clears after one minute and stays hidden during connection retries.
-- **Feral File Daily.** Long playlists now show the scheduled day even when it falls late in the list.
+- **Keep.** Temporary copies stay out of Downloads and may be removed when space runs low. Keep saves complete copies without interrupting the display. For incomplete copies, it shows download progress, then resumes your display.
+- **Offline Wi-Fi.** When a saved work is ready, the automatic Wi-Fi QR code clears after one minute and stays hidden during retries.
+- **Feral File Daily.** Long channels now display the scheduled day even when it falls late in the list.
 
 Covers FF OS 3.2.5.
 
@@ -159,10 +159,10 @@ Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 
 ### FF OS 3.2.2 — Art Computer can now display works directly from smart contracts
 
-**Art Computer now supports `web3://` links to works that a smart contract returns directly.**
+When you send a work whose **`web3://` address** points to a smart contract that returns the work directly, your Art Computer can now display it.
 
-- **WebGL display.** Fixed a blank screen on FF1 when a work used the largest texture size the device reported.
-- **Wi-Fi setup.** If Art Computer can’t join your Wi-Fi network, the setup page now shows the error automatically when your phone reconnects to the Art Computer hotspot.
+- **WebGL display.** FF1 now displays works that previously left the screen blank when they used the largest texture size FF1 reported.
+- **Wi-Fi setup.** If your Art Computer can’t join your Wi-Fi network, the setup page now shows the error automatically when your phone reconnects to the Art Computer hotspot. You can see what went wrong without reloading the page or entering your password again.
 
 Covers FF OS 3.2.2.
 
@@ -181,13 +181,13 @@ Covers mobile app 1.9.38. These changes are available in 1.9.38 on iOS and Andro
 
 ---
 
-### FF OS 3.2.1 — Art Computer can display playlists of up to 10,000 items
+### FF OS 3.2.1 — Art Computer can display channels of up to 10,000 works
 
-**Art Computer now supports playlists of up to 10,000 items and 16 MiB of playlist data.** How much you can send in a single cast still depends on the app and connection.
+You can now send a **channel of up to 10,000 works** to your Art Computer. The channel itself can be up to 16 MiB. How much you can send at once depends on your app and connection.
 
-- **Default playlist.** After pairing, Art Computer displays the default playlist again when there’s no saved playlist to resume at startup.
-- **Repeat one.** A video that can rewind now repeats without the pause and crossfade that came with reloading it.
-- **Web works.** Works that use sound now play audio again.
+- **Setup.** First pairing no longer waits for the default channel to load. At startup, a paired Art Computer displays the default channel again when there’s no saved channel to resume.
+- **Repeat one.** Videos that can rewind repeat without a pause or crossfade. Web works have sound again.
+- **Updates.** If an update from 3.1.x kept failing, installing this update skips incompatible saved channels, schedules and display settings. Shuffled channels resume on the correct work.
 
 Covers FF OS 3.2.1.
 
@@ -207,13 +207,13 @@ Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Andro
 
 ---
 
-### FF OS 3.2.0 — Art Computer can now display website artworks that block embedding
+### FF OS 3.2.0 — Art Computer now displays website artworks that block embedding
 
-**Your Art Computer now opens website artworks at their own addresses.** This lets it display works that block other pages from embedding them.
+**You can now send website artworks that block embedding to your Art Computer.** It opens each work at its own address.
 
-- **Offline display.** Website artworks saved with the older player now open live when you’re online, but you’ll need to download them again for offline display.
-- **Playback errors.** If the next work is unreachable, a notice appears over the current work and you can still interact with it.
-- **Scheduled playlists.** When a playlist updates, the current work stays on display until the next work is due or if your content settings block it.
+- **Offline display.** If you previously downloaded an ordinary website, it now opens live when you’re online. Download it again for offline display.
+- **Channel updates.** The current work stays visible until the next work is due. It also stays visible if your content settings block the next work. Videos no longer freeze when a channel refreshes during a transition. If the next work is unreachable, a notice appears and you can still interact with the current work.
+- **Setup and updates.** First pairing can finish before the default work appears. If your Art Computer can’t import its data, it can still finish updating.
 
 Covers FF OS 3.2.0.
 
@@ -237,11 +237,11 @@ Covers mobile app 1.9.36. These changes are available in 1.9.36 on iOS and Andro
 
 ### FF OS 3.1.0 — Title cards replace labels over the art
 
-**A full-screen black title card now shows the exhibition name, artist and work title for 10 seconds when a playlist starts and once an hour after that.** Owners can turn labels off to hide the card.
+You can now **see the exhibition name, artist and work title on a black title card**. It fills the screen for 10 seconds when a channel starts and once an hour after that.
 
-- **Repeat one.** Your Art Computer now remembers this setting across restarts, so each work you choose stays on display until you change it.
-- **Offline display.** When your Art Computer restarts without a network connection, it can display the last work if you saved it for offline use, and the Wi-Fi code clears after a minute.
-- **Wallet collections.** Your Art Computer now starts on the work you chose even if it’s past the first 50 works, up to the 255-work limit.
+- **Repeat one.** Set Repeat one in Control Center to keep each work you send on display until you change it. Your Art Computer remembers the setting across restarts.
+- **Wallet channels.** When you send a wallet channel, your Art Computer can now start at the work you chose among the first 255 works it finds, including on-chain fxhash works and works in positions 51–255.
+- **Offline display.** After a restart without internet, your Art Computer can display the last work it saved. The Wi-Fi join code clears after a minute if there’s a saved work.
 
 Covers FF OS 3.1.0.
 
@@ -282,13 +282,13 @@ Covers ff-cli 4.2.2. [Release notes](https://github.com/feral-file/ff-cli/releas
 
 ## Nov 17 2026
 
-### FF OS 3.0.1 — Art Computer can display onchfs works again
+### FF OS 3.0.1 — Art Computer displays onchfs works again
 
-**Art Computer now reads onchfs works directly from Ethereum, Base and Tezos.** This restores works that stopped loading when the fxhash gateway shut down.
+**Send onchfs works again.** Art Computer now reads them directly from Ethereum, Base and Tezos after the fxhash gateway closed.
 
-- **Unavailable works.** Art Computer now skips works it has identified as broken when other works in the playlist can play, except when repeating one work.
-- **Series.** Art Computer displays identical editions just once and can now pick one edition at random from a series of distinct works.
-- **Playlist updates.** When a playlist grows, newly added works now enter rotation and selecting one displays the right work.
+- **Starting a channel.** Owners and controllers can send a channel starting at a chosen available work. Display-only sites can’t. When a channel grows, new works enter rotation and selecting one displays the right work.
+- **Series.** Art Computer displays identical editions just once. In Random mode, it picks one of the distinct editions at random each time you send the channel.
+- **Unavailable works.** Art Computer skips known broken works when others are available, except when repeating one work. If an IPFS gateway times out, Art Computer reports a playback failure instead of showing a broken image icon.
 
 Covers FF OS 3.0.1.
 
