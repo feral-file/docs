@@ -1,6 +1,22 @@
 # Product updates
 
-Weekly notes on changes available in Feral File. Each entry lists the versions it covers.
+Notes on changes available in Feral File. Each entry lists the versions it covers.
+
+## Dec 30 2026
+
+### FF OS 3.2.7 — Direct Arweave and Tezos works, and signed channels required
+
+Your Art Computer now reads and verifies `ar://` works from Arweave and on-chain `tezos-storage://` works from Tezos directly, without relying on gateway links. This release also requires every channel to carry a valid signature, refusing unsigned or altered channels. On the first start after updating, your Art Computer clears any previously saved channel and schedule once and displays the default channel. Send your channel again from the Feral File app or `ff-cli` (earlier unsigned works in History cannot be replayed).
+
+- Heavy web works that exceed their memory limit are now stopped automatically, show a five-second warning, and advance to the next work so the Art Computer stays responsive.
+- Videos from servers that do not support seeking, such as Arweave, now repeat instead of freezing on their last frame, and offline downloads no longer fail when a server is slow to respond.
+- When you choose an IPFS work from your phone, your Art Computer now checks a verified gateway after two seconds instead of waiting for peers to time out, and reports sooner once a work is on screen.
+- Rotating the display or changing margins, fit, or background on web works and 3D models no longer leaves the picture frozen or stretched, and YouTube works no longer stop after about 43 seconds.
+- Channels with an address the Art Computer cannot display now skip that work and display the rest instead of rejecting the whole channel. Title cards also show the artist's alias when present.
+
+Covers FF OS 3.2.7.
+
+---
 
 ## Dec 22 2026
 
@@ -17,13 +33,14 @@ Covers mobile app 1.9.47. These changes are available in 1.9.47 on iOS and Andro
 
 ---
 
-### FF OS 3.2.6 — Download files from an artwork to your phone
+### FF OS 3.2.6 — IPFS works load directly from peers, without a gateway
 
-You can now **download files from web works** by scanning the QR code they display. Anyone on the Art Computer’s local network with the active link can download that work’s files.
+Your Art Computer now runs its own IPFS node, fetching IPFS works directly from peers and checking every block against its hash, falling back to a gateway only when no peer answers. If you already had an IPFS channel on display before updating, send it again so your Art Computer switches to direct peer loading. The first load of a large or uncommon work can take a few minutes.
 
-- **Wi-Fi setup.** On iPhone, scan the first QR code to join the hotspot. The second code appears again. Scan it to open Wi-Fi setup.
-- **Displaying art.** Send your current channel again after updating so the Art Computer can load IPFS works directly from peers. To restart a video frozen on its last frame, turn on Repeat or send it again. If a work runs out of memory, the Art Computer skips it and stays on.
-- **Future updates.** If the new version can’t boot, the Art Computer automatically returns to the previous version.
+- If an artwork runs out of memory, the Art Computer now stops and skips it instead of dropping off the network or needing to be unplugged.
+- For future updates, if a new version fails to start, the Art Computer automatically returns to the previous version, and an update cut off mid-install no longer blocks the next one.
+- Non-looping videos no longer stay frozen on their last frame when you turn on Repeat or send them again.
+- Fixed an iPhone Wi-Fi setup bug where the second QR code failed to appear after joining the Art Computer's setup hotspot.
 
 Covers FF OS 3.2.6.
 
