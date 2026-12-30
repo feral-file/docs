@@ -21,8 +21,8 @@ IA boundaries:
 ## Terminology
 
 Use [Canon's naming and brand reference](https://github.com/feral-file/canon/blob/main/reference/naming-brand.md) as the source of truth for product names (Toko, Art Computer, FF1, DP-1, display vs Art Panel). Docs-specific usage rules:
-- The verb for art is **display**, never "play" (`playlist` stays the noun). Teach `ff-cli display`, `find --display`, and `@feralfile/display`; do not teach hidden `play` aliases (keep `play` only in legacy URLs/anchors and app store names). "run" is acceptable on developer surfaces.
-- Keeping a shared playlist/channel in the app is **Add**; removing is **Remove** (never Follow, Subscribe, or Unfollow).
+- The verb for art is **display**, never "play", and the public noun is **channel** (`playlist` stays only in DP-1, code, and CLI identifiers where the spec or flag requires it). Teach `ff-cli display`, `find --display`, and `@feralfile/display`; do not teach hidden `play` aliases (keep `play` only in legacy URLs/anchors and app store names). "run" is acceptable on developer surfaces.
+- Keeping a shared channel in the app is **Add**; removing is **Remove** (never Follow, Subscribe, or Unfollow).
 - Say "token" or "a work on chain", not "NFT", unless the reader must type the word.
 - Hardware is an instrument, not a gadget.
 

@@ -20,12 +20,12 @@ Covers FF OS 3.2.7.
 
 ## Dec 22 2026
 
-### Feral File Mobile App 1.9.47 — Publish your Profile, and playlists of one series open into their works
+### Feral File Mobile App 1.9.47 — Publish your Profile, and channels of one series open into their works
 
-**Your Profile can now be published to the feed, whenever you choose.** A playlist made of one series shows its works one by one.
+**Your Profile can now be published to the feed, whenever you choose.** A channel made of one series shows its works one by one.
 
 - **Profile.** Your profile stays on your phone until you choose **Publish to the feed**; after that, your later edits are published too.
-- **Playlists.** A complete playlist of one series shows each work in the playlist's own order, and long lists scroll more smoothly.
+- **Channels.** A complete channel of one series shows each work in the channel's own order, and long lists scroll more smoothly.
 - **People.** Credits that declare the same key are one person, with one page.
 - **Art Computer.** A phone with access that is not the owner can use Interact (keyboard and gestures) on FF OS 3.2.5 or later. Browser Pairing now says it shows a code, not a QR code.
 
@@ -58,9 +58,9 @@ Covers ff-cli 4.7.3. Install or upgrade with `npm i -g @feralfile/cli`. [Release
 
 ## Dec 17 2026
 
-### Feral File Mobile App 1.9.46 — Exhibition playlists open again, and works on Base keep their identity
+### Feral File Mobile App 1.9.46 — Exhibition channels open again, and works on Base keep their identity
 
-**Feral File exhibition and series playlists can be added by link and followed again.** If an earlier import shows "Import issue", tap to retry.
+**Feral File exhibition and series channels can be added by link again.** If an earlier import shows "Import issue", tap to retry.
 
 - **One person, one page.** A curator credited with an account now opens the same page as their artist credit.
 - **Other networks.** Works on Base and other networks are no longer confused with Ethereum works that share a contract address and token ID.
@@ -99,9 +99,9 @@ Covers ff-cli 4.7.1. This includes the changes tagged as 4.7.0, which was not pu
 
 **Profile replaces Sharing key in Settings, and an artist, curator, or publisher now has one page however you reach it.** Launching and scrolling are faster.
 
-- **Profile.** Set your name, picture, biography, links and location, with your sharing keys inside. Saving updates every playlist you have shared, and those playlists have their own section. Unsaved changes are no longer lost silently.
+- **Profile.** Set your name, picture, biography, links and location, with your sharing keys inside. Saving updates every channel you have shared, and those channels have their own section. Unsaved changes are no longer lost silently.
 - **People and search.** Search shows one People group for artists and curators, and the Add row stays tappable while the app is busy.
-- **Hidden works.** Settings lists every work you have hidden, grouped by playlist, so you can restore them in one place.
+- **Hidden works.** Settings lists every work you have hidden, grouped by channel, so you can restore them in one place.
 - **Art Computer.** Owners can turn scheduled automatic OS updates off where the Art Computer offers it. Manual updates stay available.
 - **Speed and fixes.** Faster launch, smoother scrolling and less background work. Thumbnails stay on your phone longer. Images in formats such as AVIF no longer freeze the screen on Android, and adding a marketplace link keeps the app responsive.
 
@@ -178,7 +178,7 @@ Covers ff-cli 4.4.0. [Release notes](https://github.com/feral-file/ff-cli/releas
 
 When you send a work whose **`web3://` address** points to a smart contract that returns the work directly, your Art Computer can now display it.
 
-- **WebGL display.** FF1 now displays works that previously left the screen blank when they used the largest texture size FF1 reported.
+- **WebGL display.** Your Art Computer now displays works that previously left the screen blank when they used the largest texture size it reported.
 - **Wi-Fi setup.** If your Art Computer can’t join your Wi-Fi network, the setup page now shows the error automatically when your phone reconnects to the Art Computer hotspot. You can see what went wrong without reloading the page or entering your password again.
 
 Covers FF OS 3.2.2.
