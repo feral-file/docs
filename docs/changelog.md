@@ -97,7 +97,7 @@ Covers mobile app 1.9.41–1.9.44. These changes are available in 1.9.44 on iOS 
 **Your Art Computer now tries to save HTML and JavaScript works as it displays them online.** Complete copies can display offline the next time it starts. We fixed two issues that could leave copies incomplete, even for works you’d displayed before.
 
 - **Keep.** Temporary copies stay out of Downloads and may be removed when space runs low. Keep saves complete copies without interrupting the display. For incomplete copies, it shows download progress, then resumes your display.
-- **Offline Wi-Fi.** When a saved work is ready, the automatic Wi-Fi QR code clears after one minute and stays hidden during retries.
+- **Offline Wi-Fi.** When a saved work is ready and no phone is connected, the automatic Wi-Fi QR code clears one minute after it first appears and stays hidden during retries. It stays visible during manual setup or while a phone is connected.
 - **Feral File Daily.** Long channels now display the scheduled day even when it falls late in the list.
 
 Covers FF OS 3.2.5.
@@ -211,7 +211,7 @@ Covers mobile app 1.9.37. These changes are available in 1.9.37 on iOS and Andro
 
 **You can now send website artworks that block embedding to your Art Computer.** It opens each work at its own address.
 
-- **Offline display.** If you previously downloaded an ordinary website, it now opens live when you’re online. Download it again for offline display.
+- **Offline display.** If you have an older website download, your Art Computer opens the site live when online. Download it again for offline display.
 - **Channel updates.** The current work stays visible until the next work is due. It also stays visible if your content settings block the next work. Videos no longer freeze when a channel refreshes during a transition. If the next work is unreachable, a notice appears and you can still interact with the current work.
 - **Setup and updates.** First pairing can finish before the default work appears. If your Art Computer can’t import its data, it can still finish updating.
 
@@ -237,7 +237,7 @@ Covers mobile app 1.9.36. These changes are available in 1.9.36 on iOS and Andro
 
 ### FF OS 3.1.0 — Title cards replace labels over the art
 
-You can now **see the exhibition name, artist and work title on a black title card**. It fills the screen for 10 seconds when a channel starts and once an hour after that.
+With labels on, you can now **see the artist and work title on a black title card**, along with the exhibition name when available. It fills the screen for 10 seconds when a channel starts and once an hour after that.
 
 - **Repeat one.** Set Repeat one in Control Center to keep each work you send on display until you change it. Your Art Computer remembers the setting across restarts.
 - **Wallet channels.** When you send a wallet channel, your Art Computer can now start at the work you chose among the first 255 works it finds, including on-chain fxhash works and works in positions 51–255.
