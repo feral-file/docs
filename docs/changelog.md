@@ -2,6 +2,22 @@
 
 Notes on changes available in Feral File. Each entry lists the versions it covers.
 
+## Dec 31 2026
+
+### Feral File Mobile App 1.9.50 — Exhibitions get their own tab
+
+**When an exhibition opens, Home shows it: the day's work, the artists, and the curator's note.** This update also brings Raster search and steadier lists.
+
+- **Exhibitions.** A new Exhibition tab shows the day's work with the title, day of the run, artists, curator's note, and opening date. Daily is hidden while an exhibition runs.
+- **Search.** Raster works, series, and artists appear in search, and results stay where they are while more arrive. Pasting a contract address now says it can't be added.
+- **Mine.** Rows stay put while you read, retrying a failed import no longer leaves an empty duplicate, and a channel that doesn't open says why.
+- **Art Computer.** Display on a dated or Daily work shows that work. Confirm sensitive browser commands on your phone, and turn gamepads on for web works where your Art Computer supports it.
+- **Updates.** New release notes appear on Home, with a button to update the app when a newer version is out.
+
+Covers mobile app 1.9.48 through 1.9.50. These changes are available in 1.9.50 on iOS and Android.
+
+---
+
 ## Dec 30 2026
 
 ### FF OS 3.2.7 — Direct Arweave and Tezos works, and signed channels required
