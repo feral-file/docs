@@ -2,7 +2,7 @@
 
 Notes on changes available in Feral File. Each entry lists the versions it covers.
 
-## RELEASE DAY (set before merge)
+## Dec 31 2026
 
 ### Feral File Mobile App 1.9.50 — Exhibitions get their own tab
 
